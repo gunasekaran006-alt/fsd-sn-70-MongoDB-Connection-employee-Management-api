@@ -1,0 +1,28 @@
+அற்புதம்! 🥳 உங்கள் பேக்கெண்ட் அப்ளிகேஷன் இப்போது எவ்வித பிழையுமின்றி MongoDB Atlas கிளவுட் டேட்டாபேஸுடன் வெற்றிகரமாக இணைந்துவிட்டது (Successfully connected to MongoDB Atlas ✅).
+உங்கள் API முழுமையாக வேலை செய்கிறதா என்று சோதிக்க கீழே உள்ள விவரங்களைப் பயன்படுத்தவும்.
+------------------------------
+## 🧪 API Testing Guide (ஏபிஐ-ஐ சோதிக்கும் முறை)
+Postman அல்லது VS Code-ல் உள்ள Thunder Client எக்ஸ்டென்ஷனைத் திறந்து, கீழே உள்ளவாறு உங்கள் ஏபிஐ ரூட்களைச் சோதித்துப் பாருங்கள்:
+## 1. புதிய பணியாளரைச் சேர்க்க (Create Employee - POST)
+
+* Request Type: POST
+* URL: http://localhost:8080/api/employees
+* Headers: Content-Type: application/json
+* Body (JSON format): கீழே உள்ள டேட்டாவை அப்படியே காப்பி செய்து அனுப்பவும்.
+
+{
+  "name": "Gunasekaran",
+  "role": "MERN Stack Developer",
+  "department": "Engineering",
+  "salary": 95000
+}
+
+
+* எதிர்பார்க்கும் பதில் (Expected Response): 201 Created அந்த பணியாளரின் டேட்டா சேமிக்கப்பட்டு, அதற்கு ஒரு தனித்துவமான _id உருவாக்கப்பட்டுத் திரையில் தோன்றும்.
+
+## 2. அனைத்து பணியாளர்களின் பட்டியலைப் பெற (List Employees - GET)
+
+* Request Type: GET
+* URL: http://localhost:8080/api/employees
+* எதிர்பார்க்கும் பதில் (Expected Response): 200 OK நீங்கள் சேமித்த அனைத்து பணியாளர்களின் விவரங்களும் ஒரு அரே (Array) வடிவில் பட்டியலிடப்படும். [1] 
+
